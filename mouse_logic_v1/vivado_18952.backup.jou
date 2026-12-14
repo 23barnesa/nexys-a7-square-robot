@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Dec 14 00:10:33 2026
+# Process ID: 18952
+# Current directory: C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8164 C:\Users\anixh\Desktop\ECE5710\Final_Project\mouse_logic\mouse_logic_v1\mouse_logic_v1.xpr
+# Log file: C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1/vivado.log
+# Journal file: C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1/mouse_logic_v1.xpr

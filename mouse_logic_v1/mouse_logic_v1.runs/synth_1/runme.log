@@ -1,0 +1,1070 @@
+
+*** Running vivado
+    with args -log MouseLogic.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source MouseLogic.tcl
+
+
+****** Vivado v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source MouseLogic.tcl -notrace
+Command: synth_design -top MouseLogic -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 19892 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 810.219 ; gain = 178.191
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'MouseLogic' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MouseLogic.vhd:30]
+	Parameter NEAR_CM bound to: 25 - type: integer 
+	Parameter CLEAR_CM bound to: 40 - type: integer 
+	Parameter BLE_MAC bound to: 74D5C65CE29A - type: string 
+	Parameter BLE_ADDR_TYPE bound to: 8'b00110000 
+	Parameter BLE_SAMPLE_MS bound to: 50 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'SensorEscape100T' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd:48]
+	Parameter NEAR_CM bound to: 25 - type: integer 
+	Parameter CLEAR_CM bound to: 40 - type: integer 
+	Parameter REUSE_CYCLES bound to: 6100000 - type: integer 
+	Parameter QUIET_CYCLES bound to: 0 - type: integer 
+	Parameter RESET_HOLD_CYCLES bound to: 6100000 - type: integer 
+	Parameter DISPLAY_DIGIT_CYCLES bound to: 12500 - type: integer 
+	Parameter ARM_CYCLES bound to: 4 - type: integer 
+	Parameter TRIGGER_CYCLES bound to: 1000 - type: integer 
+	Parameter TICKS_PER_CM bound to: 5800 - type: integer 
+	Parameter ATTEMPT_CYCLES bound to: 3000000 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd:49]
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd:52]
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd:52]
+INFO: [Synth 8-638] synthesizing module 'reset_conditioner' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd:15]
+	Parameter HOLD_CYCLES bound to: 6100000 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd:16]
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'reset_conditioner' (1#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'sensor_system' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system.vhd:29]
+	Parameter REUSE_CYCLES bound to: 6100000 - type: integer 
+	Parameter QUIET_CYCLES bound to: 0 - type: integer 
+	Parameter ARM_CYCLES bound to: 4 - type: integer 
+	Parameter TRIGGER_CYCLES bound to: 1000 - type: integer 
+	Parameter TICKS_PER_CM bound to: 5800 - type: integer 
+	Parameter ATTEMPT_CYCLES bound to: 3000000 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'sensor_scanner_ctrl' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_scanner_ctrl.vhd:21]
+INFO: [Synth 8-256] done synthesizing module 'sensor_scanner_ctrl' (2#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_scanner_ctrl.vhd:21]
+INFO: [Synth 8-638] synthesizing module 'sensor_system_datapath' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd:39]
+	Parameter REUSE_CYCLES bound to: 6100000 - type: integer 
+	Parameter QUIET_CYCLES bound to: 0 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'counter' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+	Parameter N bound to: 2 - type: integer 
+INFO: [Synth 8-638] synthesizing module '\reg ' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 2 - type: integer 
+INFO: [Synth 8-256] done synthesizing module '\reg ' (3#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'counter' (4#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+INFO: [Synth 8-226] default block is never used [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'reg__parameterized0' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reg__parameterized0' (4#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'reg__parameterized1' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reg__parameterized1' (4#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+WARNING: [Synth 8-6014] Unused sequential element quiet_count_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd:137]
+INFO: [Synth 8-256] done synthesizing module 'sensor_system_datapath' (5#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd:39]
+INFO: [Synth 8-638] synthesizing module 'distance_unit' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit.vhd:26]
+	Parameter ARM_CYCLES bound to: 4 - type: integer 
+	Parameter TRIGGER_CYCLES bound to: 1000 - type: integer 
+	Parameter TICKS_PER_CM bound to: 5800 - type: integer 
+	Parameter ATTEMPT_CYCLES bound to: 3000000 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'distance_unit_ctrl' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_ctrl.vhd:21]
+INFO: [Synth 8-256] done synthesizing module 'distance_unit_ctrl' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_ctrl.vhd:21]
+INFO: [Synth 8-638] synthesizing module 'distance_unit_datapath' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd:29]
+	Parameter ARM_CYCLES bound to: 4 - type: integer 
+	Parameter TRIGGER_CYCLES bound to: 1000 - type: integer 
+	Parameter TICKS_PER_CM bound to: 5800 - type: integer 
+	Parameter ATTEMPT_CYCLES bound to: 3000000 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd:30]
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd:30]
+INFO: [Synth 8-638] synthesizing module 'counter__parameterized0' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+	Parameter N bound to: 10 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'reg__parameterized2' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 10 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reg__parameterized2' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'counter__parameterized0' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+INFO: [Synth 8-638] synthesizing module 'counter__parameterized1' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+	Parameter N bound to: 22 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'reg__parameterized3' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 22 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reg__parameterized3' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'counter__parameterized1' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+INFO: [Synth 8-638] synthesizing module 'counter__parameterized2' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+	Parameter N bound to: 13 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'reg__parameterized4' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 13 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reg__parameterized4' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'counter__parameterized2' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd:21]
+INFO: [Synth 8-638] synthesizing module 'reg__parameterized5' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+	Parameter N bound to: 1 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'reg__parameterized5' (6#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'distance_unit_datapath' (7#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'distance_unit' (8#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit.vhd:26]
+INFO: [Synth 8-256] done synthesizing module 'sensor_system' (9#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system.vhd:29]
+INFO: [Synth 8-638] synthesizing module 'escape_control' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/escape_control.vhd:20]
+	Parameter cycles_ms bound to: 100000 - type: integer 
+	Parameter near_cm bound to: 25 - type: integer 
+	Parameter clear_cm bound to: 40 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'sensor_command_encoder' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_command_encoder.vhd:16]
+INFO: [Synth 8-226] default block is never used [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_command_encoder.vhd:25]
+INFO: [Synth 8-256] done synthesizing module 'sensor_command_encoder' (10#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_command_encoder.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'escape_control' (11#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/escape_control.vhd:20]
+INFO: [Synth 8-638] synthesizing module 'closest_selector' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/closest_selector.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'closest_selector' (12#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/closest_selector.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'sevenseg_closest' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sevenseg_closest.vhd:24]
+	Parameter DIGIT_CYCLES bound to: 12500 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'x7segb8' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/x7segb8.vhd:29]
+	Parameter DIGIT_CYCLES bound to: 12500 - type: integer 
+	Parameter LEADING_BLANKS bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'x7segb8' (13#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/x7segb8.vhd:29]
+WARNING: [Synth 8-6014] Unused sequential element cm_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sevenseg_closest.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'sevenseg_closest' (14#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sevenseg_closest.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'SensorEscape100T' (15#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'Top' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/Top.vhd:37]
+INFO: [Synth 8-638] synthesizing module 'ClkDv' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ClkDv.vhd:15]
+	Parameter CLK_FREQ_HZ bound to: 100000000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'ClkDv' (16#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ClkDv.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'SpeedReg' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedReg.vhd:40]
+INFO: [Synth 8-256] done synthesizing module 'SpeedReg' (17#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedReg.vhd:40]
+INFO: [Synth 8-638] synthesizing module 'TurnReg' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnReg.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'TurnReg' (18#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnReg.vhd:41]
+INFO: [Synth 8-638] synthesizing module 'SpeedDecode' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedDecode.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'SpeedDecode' (19#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedDecode.vhd:42]
+INFO: [Synth 8-638] synthesizing module 'TurnDecode' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnDecode.vhd:40]
+INFO: [Synth 8-256] done synthesizing module 'TurnDecode' (20#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnDecode.vhd:40]
+INFO: [Synth 8-638] synthesizing module 'MoveCmd' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MoveCmd.vhd:52]
+INFO: [Synth 8-256] done synthesizing module 'MoveCmd' (21#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MoveCmd.vhd:52]
+INFO: [Synth 8-638] synthesizing module 'PWMFlicker' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/PWMFlicker.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'PWMFlicker' (22#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/PWMFlicker.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'Top' (23#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/Top.vhd:37]
+INFO: [Synth 8-638] synthesizing module 'ble_debug_link' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_debug_link.vhd:45]
+	Parameter CLK_HZ bound to: 100000000 - type: integer 
+	Parameter BAUD bound to: 115200 - type: integer 
+	Parameter MAC bound to: 74D5C65CE29A - type: string 
+	Parameter ADDR_TYPE bound to: 48 - type: integer 
+	Parameter SAMPLE_MS bound to: 50 - type: integer 
+	Parameter BOOT_MS bound to: 500 - type: integer 
+	Parameter SHORT_MS bound to: 1000 - type: integer 
+	Parameter LONG_MS bound to: 5000 - type: integer 
+	Parameter BACKOFF_MS bound to: 1000 - type: integer 
+	Parameter RESET_MS bound to: 10 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'ble_uart_tx' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd:23]
+	Parameter CLKS_PER_BIT bound to: 868 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'ble_uart_tx' (24#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd:23]
+INFO: [Synth 8-638] synthesizing module 'ble_uart_rx' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd:80]
+	Parameter CLKS_PER_BIT bound to: 868 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd:83]
+INFO: [Synth 8-5534] Detected attribute (* async_reg = "TRUE" *) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd:83]
+INFO: [Synth 8-256] done synthesizing module 'ble_uart_rx' (25#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd:80]
+INFO: [Synth 8-638] synthesizing module 'ble_link' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:107]
+	Parameter CLK_HZ bound to: 100000000 - type: integer 
+	Parameter MAC bound to: 74D5C65CE29A - type: string 
+	Parameter ADDR_TYPE bound to: 48 - type: integer 
+	Parameter BOOT_MS bound to: 500 - type: integer 
+	Parameter SHORT_MS bound to: 1000 - type: integer 
+	Parameter LONG_MS bound to: 5000 - type: integer 
+	Parameter BACKOFF_MS bound to: 1000 - type: integer 
+	Parameter RESET_MS bound to: 10 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'ble_str_match' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+	Parameter PATTERN bound to: CMD> - type: string 
+WARNING: [Synth 8-6014] Unused sequential element eq_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:46]
+INFO: [Synth 8-256] done synthesizing module 'ble_str_match' (26#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'ble_str_match__parameterized0' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+	Parameter PATTERN bound to: %CONNECT - type: string 
+WARNING: [Synth 8-6014] Unused sequential element eq_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:46]
+INFO: [Synth 8-256] done synthesizing module 'ble_str_match__parameterized0' (26#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'ble_str_match__parameterized1' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+	Parameter PATTERN bound to: %STREAM_OPEN% - type: string 
+WARNING: [Synth 8-6014] Unused sequential element eq_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:46]
+INFO: [Synth 8-256] done synthesizing module 'ble_str_match__parameterized1' (26#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'ble_str_match__parameterized2' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+	Parameter PATTERN bound to: %DISCONNECT - type: string 
+WARNING: [Synth 8-6014] Unused sequential element eq_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:46]
+INFO: [Synth 8-256] done synthesizing module 'ble_str_match__parameterized2' (26#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'ble_link' (27#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:107]
+INFO: [Synth 8-638] synthesizing module 'ble_telemetry' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd:48]
+	Parameter CLK_HZ bound to: 100000000 - type: integer 
+	Parameter SAMPLE_MS bound to: 50 - type: integer 
+WARNING: [Synth 8-6014] Unused sequential element tick_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd:98]
+WARNING: [Synth 8-6014] Unused sequential element turn12_reg was removed.  [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd:139]
+INFO: [Synth 8-256] done synthesizing module 'ble_telemetry' (28#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd:48]
+INFO: [Synth 8-256] done synthesizing module 'ble_debug_link' (29#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_debug_link.vhd:45]
+INFO: [Synth 8-256] done synthesizing module 'MouseLogic' (30#1) [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MouseLogic.vhd:30]
+WARNING: [Synth 8-3331] design sensor_system_datapath has unconnected port quiet_restart
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 876.746 ; gain = 244.719
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 876.746 ; gain = 244.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 876.746 ; gain = 244.719
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/constraints/MouseLogic.xdc]
+Finished Parsing XDC File [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/constraints/MouseLogic.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/constraints/MouseLogic.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/MouseLogic_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/MouseLogic_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1018.750 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1018.750 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1018.750 ; gain = 386.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1018.750 ; gain = 386.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1018.750 ; gain = 386.723
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sensor_scanner_ctrl'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'distance_unit_ctrl'
+INFO: [Synth 8-5546] ROM "TurnOut" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "highTicks" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ble_uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ble_link'
+INFO: [Synth 8-802] inferred FSM for state register 'sstate_reg' in module 'ble_link'
+INFO: [Synth 8-802] inferred FSM for state register 'sstate_reg' in module 'ble_telemetry'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  s_init |                              000 |                              000
+                 s_check |                              001 |                              001
+                 s_start |                              010 |                              010
+                  s_wait |                              011 |                              011
+                  s_save |                              100 |                              100
+                  s_next |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'sensor_scanner_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 s0_idle |                             0000 |                             0000
+                  s1_arm |                             0001 |                             0001
+              s2_trigger |                             0010 |                             0010
+            s3_wait_high |                             0011 |                             0011
+              s4_measure |                             0100 |                             0100
+                s5_check |                             0101 |                             0101
+                 s7_fail |                             0110 |                             0111
+              s6_save_ok |                             0111 |                             0110
+                 s8_done |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'distance_unit_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 |                               00
+               start_bit |                               01 |                               01
+               data_bits |                               10 |                               10
+                stop_bit |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ble_uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                waitboot |                             0001 |                             0000
+                      c1 |                             1000 |                             0001
+                      a1 |                             0111 |                             0010
+                      c2 |                             0110 |                             0011
+                      a2 |                             0101 |                             0100
+                      c3 |                             0100 |                             0101
+                      a3 |                             0011 |                             0110
+               stream_up |                             0010 |                             0111
+                 backoff |                             0000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ble_link'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  s_idle |                               00 |                               00
+                  s_send |                               01 |                               01
+                  s_wait |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sstate_reg' using encoding 'sequential' in module 'ble_link'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 |                               00
+                    send |                               01 |                               01
+               wait_done |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sstate_reg' using encoding 'sequential' in module 'ble_telemetry'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1018.750 ; gain = 386.723
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     30 Bit       Adders := 1     
+	   2 Input     27 Bit       Adders := 1     
+	   2 Input     23 Bit       Adders := 5     
+	   2 Input     22 Bit       Adders := 1     
+	   2 Input     19 Bit       Adders := 1     
+	   2 Input     17 Bit       Adders := 1     
+	   2 Input     14 Bit       Adders := 1     
+	   2 Input     13 Bit       Adders := 2     
+	   3 Input     11 Bit       Adders := 2     
+	   2 Input     10 Bit       Adders := 5     
+	   2 Input      8 Bit       Adders := 1     
+	   2 Input      7 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 2     
+	   2 Input      2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               30 Bit    Registers := 1     
+	               27 Bit    Registers := 1     
+	               23 Bit    Registers := 5     
+	               22 Bit    Registers := 1     
+	               19 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               14 Bit    Registers := 1     
+	               13 Bit    Registers := 3     
+	               10 Bit    Registers := 7     
+	                9 Bit    Registers := 5     
+	                8 Bit    Registers := 40    
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 33    
+	                3 Bit    Registers := 12    
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 34    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input     30 Bit        Muxes := 7     
+	   9 Input     30 Bit        Muxes := 1     
+	   2 Input     27 Bit        Muxes := 6     
+	   3 Input     26 Bit        Muxes := 1     
+	   3 Input     23 Bit        Muxes := 4     
+	   2 Input     23 Bit        Muxes := 4     
+	   4 Input     23 Bit        Muxes := 1     
+	   5 Input     23 Bit        Muxes := 2     
+	   3 Input     22 Bit        Muxes := 4     
+	   2 Input     22 Bit        Muxes := 1     
+	   2 Input     19 Bit        Muxes := 1     
+	   2 Input     17 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 4     
+	   2 Input     14 Bit        Muxes := 1     
+	   2 Input     13 Bit        Muxes := 2     
+	   4 Input     13 Bit        Muxes := 1     
+	   2 Input     10 Bit        Muxes := 4     
+	   4 Input     10 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 9     
+	   2 Input      8 Bit        Muxes := 3     
+	   4 Input      8 Bit        Muxes := 1     
+	   5 Input      8 Bit        Muxes := 1     
+	  18 Input      7 Bit        Muxes := 1     
+	   3 Input      7 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   3 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 15    
+	   9 Input      4 Bit        Muxes := 2     
+	  10 Input      4 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 18    
+	   4 Input      3 Bit        Muxes := 2     
+	   5 Input      3 Bit        Muxes := 3     
+	   8 Input      3 Bit        Muxes := 1     
+	   3 Input      3 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 10    
+	   3 Input      2 Bit        Muxes := 3     
+	   4 Input      2 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 66    
+	   9 Input      1 Bit        Muxes := 14    
+	   5 Input      1 Bit        Muxes := 11    
+	   4 Input      1 Bit        Muxes := 5     
+	   3 Input      1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module MouseLogic 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
+Module reset_conditioner 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 3     
+Module sensor_scanner_ctrl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   6 Input      3 Bit        Muxes := 1     
+	   6 Input      1 Bit        Muxes := 6     
+Module reg 
+Detailed RTL Component Info : 
++---Registers : 
+	                2 Bit    Registers := 1     
+Module counter 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      2 Bit       Adders := 1     
++---Muxes : 
+	   2 Input      2 Bit        Muxes := 1     
+Module reg__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 1     
+Module reg__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	                9 Bit    Registers := 1     
+Module sensor_system_datapath 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     23 Bit       Adders := 4     
++---Registers : 
+	               23 Bit    Registers := 4     
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   3 Input     23 Bit        Muxes := 4     
+	   2 Input     23 Bit        Muxes := 4     
+	   4 Input     23 Bit        Muxes := 1     
+	   3 Input     22 Bit        Muxes := 4     
+	   2 Input      4 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 4     
+Module distance_unit_ctrl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   9 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 7     
+	   9 Input      1 Bit        Muxes := 11    
+Module reg__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	               10 Bit    Registers := 1     
+Module counter__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     10 Bit        Muxes := 1     
+Module reg__parameterized3 
+Detailed RTL Component Info : 
++---Registers : 
+	               22 Bit    Registers := 1     
+Module counter__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     22 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     22 Bit        Muxes := 1     
+Module reg__parameterized4 
+Detailed RTL Component Info : 
++---Registers : 
+	               13 Bit    Registers := 1     
+Module counter__parameterized2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     13 Bit        Muxes := 1     
+Module reg__parameterized5 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module distance_unit_datapath 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
+Module distance_unit 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module sensor_command_encoder 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     10 Bit        Muxes := 1     
+	   4 Input     10 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   4 Input      3 Bit        Muxes := 1     
+Module escape_control 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     27 Bit       Adders := 1     
+	   2 Input     23 Bit       Adders := 1     
+	   3 Input     11 Bit       Adders := 2     
++---Registers : 
+	               27 Bit    Registers := 1     
+	               23 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     27 Bit        Muxes := 6     
+	   3 Input     26 Bit        Muxes := 1     
+	   5 Input     23 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 3     
+	   5 Input      3 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 6     
+	   8 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 10    
+	   5 Input      1 Bit        Muxes := 6     
+Module closest_selector 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      9 Bit        Muxes := 6     
+	   2 Input      2 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 6     
+Module x7segb8 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     14 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               14 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     14 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 1     
+	  18 Input      7 Bit        Muxes := 1     
+Module sevenseg_closest 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module SensorEscape100T 
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 4     
+Module ClkDv 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     19 Bit       Adders := 1     
++---Registers : 
+	               19 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     19 Bit        Muxes := 1     
+Module SpeedReg 
+Detailed RTL Component Info : 
++---Registers : 
+	                3 Bit    Registers := 1     
+Module TurnReg 
+Detailed RTL Component Info : 
++---Registers : 
+	               10 Bit    Registers := 1     
+Module SpeedDecode 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      8 Bit        Muxes := 1     
+Module TurnDecode 
+Detailed RTL Component Info : 
++---Muxes : 
+	  10 Input      4 Bit        Muxes := 1     
+Module MoveCmd 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     10 Bit        Muxes := 1     
+	   5 Input      8 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 6     
+	   3 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 5     
+	   5 Input      1 Bit        Muxes := 5     
+Module PWMFlicker 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     13 Bit       Adders := 1     
++---Registers : 
+	               13 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     13 Bit        Muxes := 1     
+	   4 Input     13 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 1     
+Module ble_uart_tx 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 4     
+Module ble_uart_rx 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   4 Input     10 Bit        Muxes := 1     
+	   4 Input      3 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 5     
+Module ble_str_match 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 4     
+	                1 Bit    Registers := 2     
+Module ble_str_match__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 8     
+	                1 Bit    Registers := 2     
+Module ble_str_match__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 13    
+	                1 Bit    Registers := 2     
+Module ble_str_match__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 11    
+	                1 Bit    Registers := 2     
+Module ble_link 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     30 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 1     
++---Registers : 
+	               30 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     30 Bit        Muxes := 7     
+	   9 Input     30 Bit        Muxes := 1     
+	   9 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
+	   2 Input      3 Bit        Muxes := 5     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 17    
+	   9 Input      1 Bit        Muxes := 3     
+	   3 Input      1 Bit        Muxes := 3     
+Module ble_telemetry 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     17 Bit       Adders := 1     
+	   2 Input      7 Bit       Adders := 1     
+	   2 Input      6 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 25    
+	                3 Bit    Registers := 4     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input     17 Bit        Muxes := 1     
+	   3 Input      7 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   3 Input      5 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 7     
+	   3 Input      1 Bit        Muxes := 6     
+Module ble_debug_link 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-4471] merging register 'u_m2/win_reg[8][7:0]' into 'u_m1/win_reg[4][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m2/win_reg[7][7:0]' into 'u_m1/win_reg[3][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m2/win_reg[6][7:0]' into 'u_m1/win_reg[2][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m1/win_reg[1][7:0]' into 'u_m2/win_reg[5][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m2/rx_done_d_reg' into 'u_m1/rx_done_d_reg' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:35]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[13][7:0]' into 'u_m1/win_reg[4][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[12][7:0]' into 'u_m1/win_reg[3][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[11][7:0]' into 'u_m1/win_reg[2][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[10][7:0]' into 'u_m2/win_reg[5][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[9][7:0]' into 'u_m2/win_reg[4][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[8][7:0]' into 'u_m2/win_reg[3][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/win_reg[7][7:0]' into 'u_m2/win_reg[2][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m2/win_reg[1][7:0]' into 'u_m3/win_reg[6][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m3/rx_done_d_reg' into 'u_m1/rx_done_d_reg' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:35]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[11][7:0]' into 'u_m1/win_reg[4][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[10][7:0]' into 'u_m1/win_reg[3][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[9][7:0]' into 'u_m1/win_reg[2][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[8][7:0]' into 'u_m2/win_reg[5][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[7][7:0]' into 'u_m2/win_reg[4][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[6][7:0]' into 'u_m2/win_reg[3][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[5][7:0]' into 'u_m2/win_reg[2][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[4][7:0]' into 'u_m3/win_reg[6][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[3][7:0]' into 'u_m3/win_reg[5][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[2][7:0]' into 'u_m3/win_reg[4][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/win_reg[1][7:0]' into 'u_m3/win_reg[3][7:0]' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:34]
+INFO: [Synth 8-4471] merging register 'u_m4/rx_done_d_reg' into 'u_m1/rx_done_d_reg' [C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd:35]
+INFO: [Synth 8-5544] ROM "encoder/" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "encoder/" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "U_Motors/U_TurnDecode/TurnOut" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "U_Motors/U_PWMFlicker/highTicks" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3917] design MouseLogic has port ble_mode driven by constant 1
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[23][0]' (FDE) to 'U_BLE/u_tel/snap_reg[23][2]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[22][0]' (FDE) to 'U_BLE/u_tel/snap_reg[23][1]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[21][0]' (FDE) to 'U_BLE/u_tel/snap_reg[23][2]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[20][0]' (FDE) to 'U_BLE/u_tel/snap_reg[20][1]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[23][2]' (FDE) to 'U_BLE/u_tel/snap_reg[22][3]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[22][2]' (FDE) to 'U_BLE/u_tel/snap_reg[23][1]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[23][1]' (FDE) to 'U_BLE/u_tel/snap_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tel/snap_reg[22][1]' (FDE) to 'U_BLE/u_tel/snap_reg[22][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U_BLE/u_tel/snap_reg[22][3] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\U_BLE/u_tx/shreg_reg[9] )
+INFO: [Synth 8-3886] merging instance 'U_BLE/u_tx/shreg_reg[8]' (FDE) to 'U_BLE/u_tx/shreg_reg[0]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[0]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[8]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[6]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[4]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[4]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[3]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[1]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[3]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[8]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[7]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[2]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[7]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_TurnReg/TurnOut_reg[5]' (FD) to 'U_Motors/U_TurnReg/TurnOut_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U_Motors/U_TurnReg/TurnOut_reg[7] )
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_SpeedReg/SpeedOut_reg[0]' (FD) to 'U_Motors/U_SpeedReg/SpeedOut_reg[1]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[0]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[4]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[1]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[10]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[2]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[6]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[3]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[12]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[4]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[5]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U_Motors/U_PWMFlicker/highTicks_reg[5] )
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[6]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[11]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[1]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[3]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[5]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[3]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[4]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[0]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[6]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[0]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[2]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[0]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[30]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[26]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[22]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[18]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[14]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[25]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[21]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[17]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[13]' (FDE) to 'U_Sensors/u_display/display_word_reg[31]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[31]' (FDE) to 'U_Sensors/u_display/display_word_reg[27]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[27]' (FDE) to 'U_Sensors/u_display/display_word_reg[24]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[23]' (FDE) to 'U_Sensors/u_display/display_word_reg[24]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[19]' (FDE) to 'U_Sensors/u_display/display_word_reg[24]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[15]' (FDE) to 'U_Sensors/u_display/display_word_reg[24]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[11]' (FDE) to 'U_Sensors/u_display/display_word_reg[24]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[24]' (FDE) to 'U_Sensors/u_display/display_word_reg[20]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[20]' (FDE) to 'U_Sensors/u_display/display_word_reg[16]'
+INFO: [Synth 8-3886] merging instance 'U_Sensors/u_display/display_word_reg[16]' (FDE) to 'U_Sensors/u_display/display_word_reg[12]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U_Sensors/u_display/display_word_reg[12] )
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/temp_reg[0]' (FDE) to 'U_Motors/U_MoveCmd/temp_reg[1]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[7]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[0]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_MoveCmd/HeldPWM_reg[3]' (FDE) to 'U_Motors/U_MoveCmd/HeldPWM_reg[0]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[7]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[8]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[8]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[9]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[9]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[12]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[5]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[10]'
+INFO: [Synth 8-3886] merging instance 'U_Motors/U_PWMFlicker/highTicks_reg[10]' (FDRE) to 'U_Motors/U_PWMFlicker/highTicks_reg[11]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U_Motors/U_PWMFlicker/highTicks_reg[11] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1018.750 ; gain = 386.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++------------+------------------------+---------------+----------------+
+|Module Name | RTL Object             | Depth x Width | Implemented As | 
++------------+------------------------+---------------+----------------+
+|ble_link    | SCRIPT[1]              | 32x7          | LUT            | 
+|MouseLogic  | U_BLE/u_link/SCRIPT[1] | 32x7          | LUT            | 
++------------+------------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1018.750 ; gain = 386.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1119.570 ; gain = 487.543
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |   109|
+|3     |LUT1   |   154|
+|4     |LUT2   |   161|
+|5     |LUT3   |    87|
+|6     |LUT4   |   140|
+|7     |LUT5   |   145|
+|8     |LUT6   |   453|
+|9     |MUXF7  |     6|
+|10    |FDCE   |   128|
+|11    |FDRE   |   630|
+|12    |FDSE   |    35|
+|13    |IBUF   |     8|
+|14    |OBUF   |    45|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------------------------------------+------------------------------+------+
+|      |Instance                                   |Module                        |Cells |
++------+-------------------------------------------+------------------------------+------+
+|1     |top                                        |                              |  2102|
+|2     |  U_BLE                                    |ble_debug_link                |   690|
+|3     |    u_link                                 |ble_link                      |   308|
+|4     |      u_m1                                 |ble_str_match                 |    46|
+|5     |      u_m2                                 |ble_str_match__parameterized0 |    49|
+|6     |      u_m3                                 |ble_str_match__parameterized1 |    70|
+|7     |      u_m4                                 |ble_str_match__parameterized2 |     1|
+|8     |    u_rx                                   |ble_uart_rx                   |    66|
+|9     |    u_tel                                  |ble_telemetry                 |   244|
+|10    |    u_tx                                   |ble_uart_tx                   |    53|
+|11    |  U_Motors                                 |Top                           |   140|
+|12    |    U_ClockDivider                         |ClkDv                         |    32|
+|13    |    U_MoveCmd                              |MoveCmd                       |    58|
+|14    |    U_PWMFlicker                           |PWMFlicker                    |    45|
+|15    |    U_SpeedReg                             |SpeedReg                      |     3|
+|16    |    U_TurnReg                              |TurnReg                       |     2|
+|17    |  U_Sensors                                |SensorEscape100T              |  1218|
+|18    |    u_closest                              |closest_selector              |     6|
+|19    |    u_display                              |sevenseg_closest              |    93|
+|20    |      u_display                            |x7segb8                       |    67|
+|21    |    u_escape                               |escape_control                |   266|
+|22    |    u_reset                                |reset_conditioner             |    65|
+|23    |    u_sensors                              |sensor_system                 |   774|
+|24    |      controller                           |sensor_scanner_ctrl           |    23|
+|25    |      datapath                             |sensor_system_datapath        |   566|
+|26    |        \distance_banks[0].u_distance_reg  |reg__parameterized0_2         |    21|
+|27    |        \distance_banks[1].u_distance_reg  |reg__parameterized0_3         |    51|
+|28    |        \distance_banks[2].u_distance_reg  |reg__parameterized0_4         |    20|
+|29    |        \distance_banks[3].u_distance_reg  |reg__parameterized0_5         |    52|
+|30    |        u_has_reading                      |reg__parameterized1           |    32|
+|31    |        u_read_failed                      |reg__parameterized1_6         |    90|
+|32    |        u_select                           |counter                       |    16|
+|33    |          count_register                   |\reg                          |    16|
+|34    |      measurement                          |distance_unit                 |   185|
+|35    |        controller                         |distance_unit_ctrl            |    55|
+|36    |        datapath                           |distance_unit_datapath        |   129|
+|37    |          attempt_timer                    |counter__parameterized1       |    29|
+|38    |            count_register                 |reg__parameterized3           |    29|
+|39    |          centimetre_counter               |counter__parameterized0       |    25|
+|40    |            count_register                 |reg__parameterized2_1         |    25|
+|41    |          distance_register                |reg__parameterized0           |     9|
+|42    |          fine_counter                     |counter__parameterized2       |    37|
+|43    |            count_register                 |reg__parameterized4           |    37|
+|44    |          phase_timer                      |counter__parameterized0_0     |    26|
+|45    |            count_register                 |reg__parameterized2           |    26|
+|46    |          status_register                  |reg__parameterized5           |     1|
++------+-------------------------------------------+------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1120.594 ; gain = 488.566
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1120.594 ; gain = 346.562
+Synthesis Optimization Complete : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1120.594 ; gain = 488.566
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 115 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1136.484 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+211 Infos, 10 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1136.484 ; gain = 781.879
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1136.484 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1/mouse_logic_v1.runs/synth_1/MouseLogic.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file MouseLogic_utilization_synth.rpt -pb MouseLogic_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 13 21:52:36 2026...

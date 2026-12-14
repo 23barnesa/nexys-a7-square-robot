@@ -1,0 +1,62 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Dec 14 00:11:31 2026
+# Process ID: 10920
+# Current directory: C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/mouse_logic_v1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent500 C:\Users\anixh\Documents\GitHub\nexys-a7-square-robot\mouse_logic_v1\mouse_logic_v1.xpr
+# Log file: C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/mouse_logic_v1/vivado.log
+# Journal file: C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/mouse_logic_v1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/mouse_logic_v1/mouse_logic_v1.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1' since last save.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ClkDv.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ClkDv.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_scanner_ctrl.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_scanner_ctrl.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_ctrl.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_ctrl.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_command_encoder.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_command_encoder.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/escape_control.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/escape_control.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/closest_selector.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/closest_selector.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/x7segb8.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/x7segb8.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sevenseg_closest.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sevenseg_closest.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedReg.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedReg.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnReg.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnReg.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedDecode.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedDecode.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnDecode.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnDecode.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MoveCmd.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MoveCmd.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/PWMFlicker.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/PWMFlicker.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/Top.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/Top.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_debug_link.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_debug_link.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MouseLogic.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MouseLogic.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_board_top.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_board_top.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/constraints/MouseLogic.xdc', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/constraints/MouseLogic.xdc'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_escape.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_escape.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_board_helpers.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_board_helpers.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_class_components.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_class_components.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_distance_unit.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_distance_unit.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_ble_link.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_ble_link.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_sensor_board_top.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_sensor_board_top.vhd'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/Users/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_sensor_system.vhd', nor could it be found using path 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/sim/tb_sensor_system.vhd'.
+Scanning sources...
+Finished scanning sources
+WARNING: [filemgmt 56-2] IPUserFilesDir: Could not find the directory 'C:/Users/anixh/Documents/GitHub/nexys-a7-square-robot/mouse_logic_v1/mouse_logic_v1.ip_user_files', nor could it be found using path 'C:/Users/anixh/Desktop/ECE5710/Final_Project/mouse_logic/mouse_logic_v1/mouse_logic_v1.ip_user_files'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.1/data/ip'.
+open_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:10 . Memory (MB): peak = 897.172 ; gain = 231.445
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 00:13:25 2026...

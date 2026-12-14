@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1797216704">
+  <File Type="BITSTR-BMM" Name="MouseLogic_bd.bmm"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="MouseLogic_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="MouseLogic_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR" Name="MouseLogic_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="MouseLogic.tcl"/>
+  <File Type="OPT-TIMING" Name="MouseLogic_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="MouseLogic_opt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="MouseLogic_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="MouseLogic_reports.tcl"/>
+  <File Type="OPT-DRC" Name="MouseLogic_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="MouseLogic.hwdef"/>
+  <File Type="PWROPT-DCP" Name="MouseLogic_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="MouseLogic_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="MouseLogic_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="MouseLogic_placed.dcp"/>
+  <File Type="PLACE-IO" Name="MouseLogic_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="MouseLogic_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="MouseLogic_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="MouseLogic_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="MouseLogic_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="MouseLogic_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="MouseLogic_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BGN" Name="MouseLogic.bgn"/>
+  <File Type="PLACE-TIMING" Name="MouseLogic_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="MouseLogic_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="MouseLogic.bin"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="MouseLogic_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="MouseLogic_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="MouseLogic_drc_physopted.rpt"/>
+  <File Type="BITSTR-MSK" Name="MouseLogic.msk"/>
+  <File Type="PHYSOPT-TIMING" Name="MouseLogic_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="MouseLogic_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="MouseLogic_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="MouseLogic_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="MouseLogic_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="MouseLogic_drc_routed.pb"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="MouseLogic.ltx"/>
+  <File Type="ROUTE-DRC-RPX" Name="MouseLogic_drc_routed.rpx"/>
+  <File Type="BITSTR-MMI" Name="MouseLogic.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="MouseLogic_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="MouseLogic_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-SYSDEF" Name="MouseLogic.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="MouseLogic_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="MouseLogic_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="MouseLogic_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="MouseLogic_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="MouseLogic_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="MouseLogic_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="MouseLogic_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="MouseLogic_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="MouseLogic_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="MouseLogic_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="MouseLogic_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="MouseLogic_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="MouseLogic_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="MouseLogic_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="MouseLogic_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="MouseLogic_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="MouseLogic_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="MouseLogic_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="MouseLogic_bus_skew_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="MouseLogic.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="MouseLogic_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-RBT" Name="MouseLogic.rbt"/>
+  <File Type="BITSTR-NKY" Name="MouseLogic.nky"/>
+  <File Type="BG-DRC" Name="MouseLogic.drc"/>
+  <File Type="RDI-RDI" Name="MouseLogic.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ClkDv.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reset_conditioner.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_scanner_ctrl.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/reg.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/counter.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system_datapath.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_ctrl.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit_datapath.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/distance_unit.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_system.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_command_encoder.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/escape_control.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/closest_selector.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/x7segb8.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sevenseg_closest.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SensorEscape100T.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedReg.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnReg.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/SpeedDecode.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/TurnDecode.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MoveCmd.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/PWMFlicker.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/Top.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_uart.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_link.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_telemetry.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/ble_debug_link.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/MouseLogic.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/rtl/sensor_board_top.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="MouseLogic"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../../../../../Documents/GitHub/nexys-a7-square-robot/MouseLogic-FSM/constraints/MouseLogic.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2019">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream">
+      <Option Id="BinFile">1</Option>
+    </Step>
+  </Strategy>
+</GenRun>

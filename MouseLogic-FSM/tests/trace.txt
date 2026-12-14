@@ -1,0 +1,21 @@
+Note: PASS: six turn priority and duration tests
+Note: TRACE t_ms=1323 LEDs=50F8 enabled_us_since_change=1
+Note: TRACE t_ms=2091 LEDs=10F1 enabled_us_since_change=768250
+Note: TRACE case=1 LED14_ms=768 LED15_ms=0 right_ms=768 left_ms=0 other_enabled_ms=0
+Note: TRACE t_ms=2812 LEDs=50F2 enabled_us_since_change=1
+Note: TRACE t_ms=3580 LEDs=10F1 enabled_us_since_change=768250
+Note: TRACE case=2 LED14_ms=768 LED15_ms=0 right_ms=0 left_ms=768 other_enabled_ms=0
+Note: TRACE t_ms=4208 LEDs=90F4 enabled_us_since_change=0
+Note: TRACE t_ms=4589 LEDs=10F1 enabled_us_since_change=180600
+Note: TRACE case=3 LED14_ms=0 LED15_ms=381 right_ms=0 left_ms=0 other_enabled_ms=0
+Note: TRACE t_ms=4985 LEDs=52F8 enabled_us_since_change=1
+Note: TRACE case=4 LED14_ms=615 LED15_ms=0 right_ms=615 left_ms=0 other_enabled_ms=0
+Note: TRACE t_ms=5753 LEDs=10F8 enabled_us_since_change=768250
+Note: TRACE case=5 LED14_ms=153 LED15_ms=0 right_ms=153 left_ms=0 other_enabled_ms=0
+Note: TRACE t_ms=7153 LEDs=57F8 enabled_us_since_change=1
+Note: TRACE t_ms=7921 LEDs=17F8 enabled_us_since_change=768250
+Note: TRACE t_ms=8400 LEDs=57F8 enabled_us_since_change=1
+Note: TRACE t_ms=9169 LEDs=0FF0 enabled_us_since_change=768250
+Note: TRACE case=6 LED14_ms=1537 LED15_ms=0 right_ms=1537 left_ms=0 other_enabled_ms=0
+Note: TRACE case=7 LED14_ms=0 LED15_ms=0 right_ms=0 left_ms=0 other_enabled_ms=0
+Note: TRACE case=8 LED14_ms=0 LED15_ms=0 right_ms=0 left_ms=0 other_enabled_ms=0
