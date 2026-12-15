@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               16M
+Start Address      0x00000000
+End Address        0x00FFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x000795DB    Dec 15 10:40:49 2026    C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.runs/impl_1/cat_receiver.bit

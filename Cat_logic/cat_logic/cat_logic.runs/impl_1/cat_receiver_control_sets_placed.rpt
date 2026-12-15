@@ -1,0 +1,106 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Tue Dec 15 10:40:10 2026
+| Host         : LabAni running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file cat_receiver_control_sets_placed.rpt
+| Design       : cat_receiver
+| Device       : xc7a100t
+-----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    28 |
+|    Minimum number of control sets                        |    28 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    89 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    28 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     3 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     7 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     6 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     7 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              22 |           11 |
+| No           | No                    | Yes                    |              87 |           38 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |              31 |            8 |
+| Yes          | No                    | Yes                    |             267 |           78 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------+-----------------------------------------------+------------------+------------------+----------------+
+|   Clock Signal  |                 Enable Signal                 | Set/Reset Signal | Slice Load Count | Bel Load Count |
++-----------------+-----------------------------------------------+------------------+------------------+----------------+
+|  clk25_BUFG     | UTX/TxD_i_1_n_0                               | btn_IBUF[3]      |                1 |              1 |
+|  mclk_IBUF_BUFG |                                               | btn_IBUF[3]      |                1 |              2 |
+|  clk25_BUFG     | Wheel_R/i2c_state_machine/high_byte0          |                  |                1 |              4 |
+|  clk25_BUFG     | Wheel_L/i2c_state_machine/high_byte0          |                  |                1 |              4 |
+|  clk25_BUFG     | URX/bit_count[3]_i_1_n_0                      | btn_IBUF[3]      |                1 |              4 |
+|  clk25_BUFG     | URX/E[0]                                      | btn_IBUF[3]      |                2 |              6 |
+|  clk25_BUFG     | Wheel_R/i2c_master_comp/btn[3]                |                  |                4 |              7 |
+|  clk25_BUFG     | Wheel_R/i2c_master_comp/data_rd[7]_i_1__0_n_0 | btn_IBUF[3]      |                2 |              8 |
+|  clk25_BUFG     | Wheel_R/i2c_state_machine/low_byte0           |                  |                1 |              8 |
+|  clk25_BUFG     | Wheel_L/i2c_master_comp/data_rd[7]_i_1_n_0    | btn_IBUF[3]      |                2 |              8 |
+|  clk25_BUFG     | Wheel_L/i2c_state_machine/low_byte0           |                  |                1 |              8 |
+|  clk25_BUFG     | URX/rxbuff                                    | btn_IBUF[3]      |                3 |              8 |
+|  clk25_BUFG     | Wheel_R/i2c_master_comp/busy1                 | btn_IBUF[3]      |                4 |              9 |
+|  clk25_BUFG     | Wheel_L/i2c_master_comp/busy1                 | btn_IBUF[3]      |                5 |              9 |
+|  clk25_BUFG     | UTX/txbuff[6]_i_1_n_0                         | btn_IBUF[3]      |                3 |             11 |
+|  clk25_BUFG     | Wheel_R/i2c_state_machine/E[0]                | btn_IBUF[3]      |                3 |             12 |
+|  clk25_BUFG     | Wheel_L/i2c_state_machine/E[0]                | btn_IBUF[3]      |                3 |             12 |
+|  clk25_BUFG     | URX/baud_count[11]_i_1_n_0                    | btn_IBUF[3]      |                4 |             12 |
+|  clk25_BUFG     | UTX/baud_count                                | btn_IBUF[3]      |                4 |             12 |
+|  clk25_BUFG     | Wheel_R/i2c_state_machine/angle_valid         | btn_IBUF[3]      |                2 |             13 |
+|  clk25_BUFG     | Wheel_L/i2c_state_machine/angle_valid         | btn_IBUF[3]      |                3 |             13 |
+|  clk25_BUFG     | POSE/FSM/Q[2]                                 | btn_IBUF[3]      |                4 |             16 |
+|  clk25_BUFG     | POSE/FSM/Q[0]                                 | btn_IBUF[3]      |                7 |             21 |
+|  clk25_BUFG     |                                               |                  |               11 |             22 |
+|  clk25_BUFG     | URX/rxbuff_reg[7]_0                           | btn_IBUF[3]      |                6 |             23 |
+|  clk25_BUFG     | STREAM_FSM/word_load                          | btn_IBUF[3]      |                7 |             27 |
+|  clk25_BUFG     | POSE/FSM/Q[1]                                 | btn_IBUF[3]      |               12 |             42 |
+|  clk25_BUFG     |                                               | btn_IBUF[3]      |               37 |             85 |
++-----------------+-----------------------------------------------+------------------+------------------+----------------+
+
+

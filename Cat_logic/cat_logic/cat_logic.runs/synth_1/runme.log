@@ -1,0 +1,1030 @@
+
+*** Running vivado
+    with args -log cat_receiver.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source cat_receiver.tcl
+
+
+****** Vivado v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source cat_receiver.tcl -notrace
+Command: synth_design -top cat_receiver -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 13572 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 809.934 ; gain = 177.199
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'cat_receiver' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/cat_receiver.vhd:60]
+INFO: [Synth 8-638] synthesizing module 'clkdiv' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Example 25/clkdiv.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'clkdiv' (1#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Example 25/clkdiv.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'uart_rx' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Example 25/uart_rx.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'uart_rx' (2#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Example 25/uart_rx.vhd:19]
+INFO: [Synth 8-638] synthesizing module 'uart_tx' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Example 25/uart_tx.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'uart_tx' (3#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Example 25/uart_tx.vhd:17]
+INFO: [Synth 8-638] synthesizing module 'encoder_read' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/encoder_read.vhd:48]
+	Parameter REVERSE bound to: 1 - type: bool 
+INFO: [Synth 8-638] synthesizing module 'i2c_master' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Downloads/i2c_master.vhd:54]
+	Parameter input_clk bound to: 25000000 - type: integer 
+	Parameter bus_clk bound to: 100000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'i2c_master' (4#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/imports/Downloads/i2c_master.vhd:54]
+INFO: [Synth 8-638] synthesizing module 'i2c_stateMachine' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/i2c_stateMachine.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'i2c_stateMachine' (5#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/i2c_stateMachine.vhd:53]
+INFO: [Synth 8-638] synthesizing module 'wheel_counter' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:51]
+	Parameter REVERSE bound to: 1 - type: bool 
+WARNING: [Synth 8-6014] Unused sequential element diff_reg was removed.  [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:79]
+WARNING: [Synth 8-6014] Unused sequential element d_reg was removed.  [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:87]
+INFO: [Synth 8-256] done synthesizing module 'wheel_counter' (6#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'encoder_read' (7#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/encoder_read.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'encoder_read__parameterized0' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/encoder_read.vhd:48]
+	Parameter REVERSE bound to: 0 - type: bool 
+INFO: [Synth 8-638] synthesizing module 'wheel_counter__parameterized0' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:51]
+	Parameter REVERSE bound to: 0 - type: bool 
+WARNING: [Synth 8-6014] Unused sequential element diff_reg was removed.  [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:79]
+WARNING: [Synth 8-6014] Unused sequential element d_reg was removed.  [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:87]
+INFO: [Synth 8-256] done synthesizing module 'wheel_counter__parameterized0' (7#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'encoder_read__parameterized0' (7#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/encoder_read.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'State_update' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/State_update.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'state_update_FSM' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/state_update_FSM.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'state_update_FSM' (8#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/state_update_FSM.vhd:47]
+INFO: [Synth 8-638] synthesizing module 'State_update_datapath' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/State_update_datapath.vhd:76]
+INFO: [Synth 8-638] synthesizing module 'N_reg' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:48]
+	Parameter N bound to: 21 - type: integer 
+	Parameter init bound to: 32'sb00000000000000000000000000000000 
+WARNING: [Synth 8-614] signal 'r' is read in the process but is not in the sensitivity list [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'N_reg' (9#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'N_reg__parameterized0' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:48]
+	Parameter N bound to: 20 - type: integer 
+	Parameter init bound to: 32'sb00000000000000000000000000000000 
+WARNING: [Synth 8-614] signal 'r' is read in the process but is not in the sensitivity list [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'N_reg__parameterized0' (9#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'N_reg__parameterized1' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:48]
+	Parameter N bound to: 16 - type: integer 
+	Parameter init bound to: 32'sb00000000000000000000000000000000 
+WARNING: [Synth 8-614] signal 'r' is read in the process but is not in the sensitivity list [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'N_reg__parameterized1' (9#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'N_reg_unsigned' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg_unsigned.vhd:48]
+	Parameter N bound to: 16 - type: integer 
+	Parameter init bound to: 32'sb00000000000000000000000000000000 
+WARNING: [Synth 8-614] signal 'r' is read in the process but is not in the sensitivity list [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg_unsigned.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'N_reg_unsigned' (10#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg_unsigned.vhd:48]
+INFO: [Synth 8-256] done synthesizing module 'State_update_datapath' (11#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/State_update_datapath.vhd:76]
+INFO: [Synth 8-256] done synthesizing module 'State_update' (12#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/State_update.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'send_per' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/send_per.vhd:43]
+	Parameter PERIOD bound to: 1000000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'send_per' (13#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/send_per.vhd:43]
+INFO: [Synth 8-638] synthesizing module 'streaming_transmit_fsm' [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/streaming_transmit_fsm.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'streaming_transmit_fsm' (14#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/streaming_transmit_fsm.vhd:51]
+WARNING: [Synth 8-614] signal 'clr' is read in the process but is not in the sensitivity list [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/cat_receiver.vhd:207]
+INFO: [Synth 8-256] done synthesizing module 'cat_receiver' (15#1) [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/new/cat_receiver.vhd:60]
+WARNING: [Synth 8-3917] design cat_receiver has port jc9 driven by constant 1
+WARNING: [Synth 8-3917] design cat_receiver has port jc8 driven by constant 1
+WARNING: [Synth 8-3331] design encoder_read__parameterized0 has unconnected port clr
+WARNING: [Synth 8-3331] design encoder_read has unconnected port clr
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[4]
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[2]
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[1]
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 874.691 ; gain = 241.957
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 874.691 ; gain = 241.957
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 874.691 ; gain = 241.957
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sw[0]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:6]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:6]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:7]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:7]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:8]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:8]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[4]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:10]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:10]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[5]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:11]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:11]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[6]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:12]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:12]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[7]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:13]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:13]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[8]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:14]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:14]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[9]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:15]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:15]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[10]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:16]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:16]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[11]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:17]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:17]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[12]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:18]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:18]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[13]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:19]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:19]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[14]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:20]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'sw[15]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:21]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[4]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:28]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:28]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[5]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:29]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:29]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[6]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:30]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:30]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[7]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:31]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:31]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[8]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:32]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:32]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[9]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:33]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:33]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[10]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:34]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:34]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[11]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:35]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:35]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[12]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:36]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:36]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[13]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:37]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:37]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[14]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:38]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:38]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld[15]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:39]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:39]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld16b'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:42]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:42]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld16g'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:43]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:43]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld16r'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:44]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:44]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld17b'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:45]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:45]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld17g'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:46]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:46]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ld17r'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:47]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:47]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[6]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:50]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:50]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[5]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:51]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:51]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[4]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:52]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:52]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:53]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:53]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:54]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:54]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:55]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:55]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a_to_g[0]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:56]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:56]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:58]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:58]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[0]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:60]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:60]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:61]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:61]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:62]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:62]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:63]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:63]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[4]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:64]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:64]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[5]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:65]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:65]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[6]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:66]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:66]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[7]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:67]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:67]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'rstn'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:70]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:70]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ja4'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:81]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:81]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ja10'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:85]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:85]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jb7'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:92]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:92]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jb8'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:93]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:93]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jb9'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:94]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:94]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jb10'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:95]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:95]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd1'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:109]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:109]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd2'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:110]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:110]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd3'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:111]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:111]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd4'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:112]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:112]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd7'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:113]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:113]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd8'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:114]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:114]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd9'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:115]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:115]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'jd10'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:116]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:116]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_n[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:119]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:119]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_p[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:120]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:120]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_n[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:121]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:121]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_p[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:122]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:122]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_n[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:123]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:123]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_p[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:124]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:124]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_n[4]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:125]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:125]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'xa_p[4]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:126]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:126]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'red[0]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:129]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:129]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'red[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:130]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:130]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'red[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:131]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:131]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'red[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:132]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:132]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'green[0]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:134]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:134]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'green[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:135]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:135]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'green[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:136]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:136]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'green[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:137]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:137]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'blue[0]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:139]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:139]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'blue[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:140]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:140]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'blue[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:141]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:141]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'blue[3]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:142]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:142]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'hsync'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:144]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:144]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'vsync'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:145]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:145]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_MISO'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:148]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:148]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_MOSI'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:149]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:149]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_SCLK'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:150]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:150]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_CSN'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:151]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:151]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_INT[1]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:152]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:152]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'ACL_INT[2]'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:153]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:153]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'TMP_SCL'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:156]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:156]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'TMP_SDA'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:157]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:157]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'TMP_INT'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:158]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:158]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'TMP_CT'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:159]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:159]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'MIC_CLK'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:162]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:162]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'MIC_DATA'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:163]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:163]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'MIC_LRSEL'. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:164]
+INFO: [Common 17-14] Message 'Vivado 12-584' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:164]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc:164]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/constrs_1/imports/new/const.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/cat_receiver_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/cat_receiver_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1004.035 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1004.035 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1004.035 ; gain = 371.301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1004.035 ; gain = 371.301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1004.035 ; gain = 371.301
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_master'
+INFO: [Synth 8-802] inferred FSM for state register 'present_state_reg' in module 'i2c_stateMachine'
+INFO: [Synth 8-802] inferred FSM for state register 'present_state_reg' in module 'state_update_FSM'
+INFO: [Synth 8-802] inferred FSM for state register 'present_state_reg' in module 'streaming_transmit_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    mark |                              000 |                              000
+                   start |                              001 |                              001
+                   delay |                              010 |                              010
+                   shift |                              011 |                              011
+                    stop |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    mark |                              000 |                              000
+                   start |                              001 |                              001
+                   delay |                              010 |                              010
+                   shift |                              011 |                              011
+                    stop |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   ready |                        000000001 |                             0000
+                   start |                        000000010 |                             0001
+                 command |                        000000100 |                             0010
+                slv_ack1 |                        000001000 |                             0011
+                      wr |                        000010000 |                             0100
+                slv_ack2 |                        000100000 |                             0110
+                      rd |                        001000000 |                             0101
+                mstr_ack |                        010000000 |                             0111
+                    stop |                        100000000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'i2c_master'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              000 |                              001
+                   start |                              001 |                              000
+                  writeh |                              010 |                              010
+                  writel |                              011 |                              011
+                     r1h |                              100 |                              100
+                     r1l |                              101 |                              101
+                     r2h |                              110 |                              110
+                     r2l |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'present_state_reg' using encoding 'sequential' in module 'i2c_stateMachine'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                waitboth |                             0001 |                               00
+                    calc |                             0010 |                               01
+                    move |                             0100 |                               10
+                    turn |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'present_state_reg' using encoding 'one-hot' in module 'state_update_FSM'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                            00001 |                              000
+                    load |                            00010 |                              001
+              start_byte |                            00100 |                              010
+                 wait_hi |                            01000 |                              011
+                 wait_lo |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'present_state_reg' using encoding 'one-hot' in module 'streaming_transmit_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1004.035 ; gain = 371.301
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input     21 Bit       Adders := 3     
+	   3 Input     21 Bit       Adders := 1     
+	   2 Input     20 Bit       Adders := 1     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input     12 Bit       Adders := 4     
+	   3 Input     12 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 4     
+	   2 Input      3 Bit       Adders := 3     
++---Registers : 
+	               32 Bit    Registers := 2     
+	               30 Bit    Registers := 1     
+	               21 Bit    Registers := 2     
+	               20 Bit    Registers := 2     
+	               16 Bit    Registers := 2     
+	               12 Bit    Registers := 6     
+	                8 Bit    Registers := 17    
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 32    
++---Muxes : 
+	   2 Input     20 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 2     
+	   5 Input     12 Bit        Muxes := 2     
+	   2 Input     11 Bit        Muxes := 4     
+	   9 Input      9 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 18    
+	   5 Input      8 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 10    
+	   6 Input      8 Bit        Muxes := 2     
+	   8 Input      8 Bit        Muxes := 2     
+	   4 Input      8 Bit        Muxes := 1     
+	   5 Input      5 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 4     
+	   5 Input      4 Bit        Muxes := 2     
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 2     
+	   2 Input      3 Bit        Muxes := 27    
+	   8 Input      3 Bit        Muxes := 2     
+	   5 Input      1 Bit        Muxes := 12    
+	   4 Input      1 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 16    
+	   3 Input      1 Bit        Muxes := 3     
+	   9 Input      1 Bit        Muxes := 14    
+	   6 Input      1 Bit        Muxes := 6     
+	   8 Input      1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module cat_receiver 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   3 Input      1 Bit        Muxes := 1     
+Module uart_rx 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   5 Input     12 Bit        Muxes := 1     
+	   5 Input      4 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 4     
+	   5 Input      1 Bit        Muxes := 6     
+Module uart_tx 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   5 Input     12 Bit        Muxes := 1     
+	   5 Input      8 Bit        Muxes := 2     
+	   5 Input      4 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 4     
+	   5 Input      1 Bit        Muxes := 5     
+Module i2c_master 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 5     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   9 Input      9 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 9     
+	   2 Input      8 Bit        Muxes := 4     
+	   6 Input      8 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 4     
+	   3 Input      1 Bit        Muxes := 1     
+	   9 Input      1 Bit        Muxes := 7     
+	   6 Input      1 Bit        Muxes := 3     
+Module i2c_stateMachine 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   8 Input      8 Bit        Muxes := 1     
+	   8 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 8     
+	   8 Input      1 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 2     
+Module wheel_counter 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   3 Input     12 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	                1 Bit    Registers := 2     
+Module wheel_counter__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   3 Input     12 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	                1 Bit    Registers := 2     
+Module state_update_FSM 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+Module N_reg 
+Detailed RTL Component Info : 
++---Registers : 
+	               21 Bit    Registers := 1     
+Module N_reg__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	               20 Bit    Registers := 1     
+Module N_reg__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module N_reg_unsigned 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module State_update_datapath 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     21 Bit       Adders := 3     
+	   3 Input     21 Bit       Adders := 1     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input     12 Bit       Adders := 2     
++---Muxes : 
+	   2 Input     11 Bit        Muxes := 4     
+Module send_per 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     20 Bit       Adders := 1     
++---Registers : 
+	               20 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     20 Bit        Muxes := 1     
+Module streaming_transmit_fsm 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               30 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+	   4 Input      8 Bit        Muxes := 1     
+	   5 Input      5 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 4     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3936] Found unconnected internal register 'Wheel_L/i2c_state_machine/high_byte_reg' and it is trimmed from '8' to '4' bits. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/i2c_stateMachine.vhd:63]
+WARNING: [Synth 8-3936] Found unconnected internal register 'Wheel_R/i2c_state_machine/high_byte_reg' and it is trimmed from '8' to '4' bits. [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/i2c_stateMachine.vhd:63]
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x8)+(A:0xc91)*B.
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/pR is absorbed into DSP POSE/dp/plusOp.
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x8)+(A:0xc91)*B.
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/pL is absorbed into DSP POSE/dp/plusOp.
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x80000)+A*(B:0x2782).
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/pphi2 is absorbed into DSP POSE/dp/plusOp.
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x20000)+A*B.
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/py is absorbed into DSP POSE/dp/plusOp.
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x800000)+A*(B:0x51ec).
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/ys is absorbed into DSP POSE/dp/plusOp.
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x20000)+A*B.
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/px is absorbed into DSP POSE/dp/plusOp.
+DSP Report: Generating DSP POSE/dp/plusOp, operation Mode is: (C:0x800000)+A*(B:0x51ec).
+DSP Report: operator POSE/dp/plusOp is absorbed into DSP POSE/dp/plusOp.
+DSP Report: operator POSE/dp/xs is absorbed into DSP POSE/dp/plusOp.
+WARNING: [Synth 8-3917] design cat_receiver has port jc9 driven by constant 1
+WARNING: [Synth 8-3917] design cat_receiver has port jc8 driven by constant 1
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[4]
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[2]
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[1]
+WARNING: [Synth 8-3331] design cat_receiver has unconnected port btn[0]
+INFO: [Synth 8-3886] merging instance 'STREAM_FSM/word_reg[29]' (FDCE) to 'STREAM_FSM/word_reg[27]'
+INFO: [Synth 8-3886] merging instance 'STREAM_FSM/word_reg[28]' (FDCE) to 'STREAM_FSM/word_reg[27]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\STREAM_FSM/word_reg[27] )
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/data_tx_reg[3]' (FDE) to 'Wheel_L/i2c_master_comp/data_tx_reg[2]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/data_tx_reg[1]' (FDE) to 'Wheel_L/i2c_master_comp/data_tx_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/data_tx_reg[0]' (FDE) to 'Wheel_L/i2c_master_comp/addr_rw_reg[1]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/addr_rw_reg[6]' (FDE) to 'Wheel_L/i2c_master_comp/addr_rw_reg[2]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/addr_rw_reg[7]' (FDE) to 'Wheel_L/i2c_master_comp/addr_rw_reg[1]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/addr_rw_reg[1]' (FDE) to 'Wheel_L/i2c_master_comp/addr_rw_reg[4]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/addr_rw_reg[2]' (FDE) to 'Wheel_L/i2c_master_comp/addr_rw_reg[3]'
+INFO: [Synth 8-3886] merging instance 'Wheel_L/i2c_master_comp/addr_rw_reg[3]' (FDE) to 'Wheel_L/i2c_master_comp/addr_rw_reg[5]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\Wheel_L/i2c_master_comp/addr_rw_reg[4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\Wheel_L/i2c_master_comp/addr_rw_reg[5] )
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/data_tx_reg[3]' (FDE) to 'Wheel_R/i2c_master_comp/data_tx_reg[2]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/data_tx_reg[1]' (FDE) to 'Wheel_R/i2c_master_comp/data_tx_reg[0]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/data_tx_reg[0]' (FDE) to 'Wheel_R/i2c_master_comp/addr_rw_reg[1]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/addr_rw_reg[6]' (FDE) to 'Wheel_R/i2c_master_comp/addr_rw_reg[2]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/addr_rw_reg[7]' (FDE) to 'Wheel_R/i2c_master_comp/addr_rw_reg[1]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/addr_rw_reg[1]' (FDE) to 'Wheel_R/i2c_master_comp/addr_rw_reg[4]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/addr_rw_reg[2]' (FDE) to 'Wheel_R/i2c_master_comp/addr_rw_reg[3]'
+INFO: [Synth 8-3886] merging instance 'Wheel_R/i2c_master_comp/addr_rw_reg[3]' (FDE) to 'Wheel_R/i2c_master_comp/addr_rw_reg[5]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\Wheel_R/i2c_master_comp/addr_rw_reg[4] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\Wheel_R/i2c_master_comp/addr_rw_reg[5] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1004.035 ; gain = 371.301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++----------------------+--------------------+---------------+----------------+
+|Module Name           | RTL Object         | Depth x Width | Implemented As | 
++----------------------+--------------------+---------------+----------------+
+|State_update_datapath | SIN_LUT[0]         | 256x16        | LUT            | 
+|State_update_datapath | SIN_LUT[0]         | 256x16        | LUT            | 
+|cat_receiver          | POSE/dp/SIN_LUT[0] | 256x16        | LUT            | 
+|cat_receiver          | POSE/dp/SIN_LUT[0] | 256x16        | LUT            | 
++----------------------+--------------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping  Report (see note below)
++----------------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name           | DSP Mapping               | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|State_update_datapath | (C:0x8)+(A:0xc91)*B       | 12     | 13     | 5      | -      | 30     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|State_update_datapath | (C:0x8)+(A:0xc91)*B       | 12     | 13     | 5      | -      | 30     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|State_update_datapath | (C:0x80000)+A*(B:0x2782)  | 21     | 15     | 21     | -      | 37     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|State_update_datapath | (C:0x20000)+A*B           | 20     | 16     | 19     | -      | 36     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|State_update_datapath | (C:0x800000)+A*(B:0x51ec) | 21     | 16     | 25     | -      | 38     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|State_update_datapath | (C:0x20000)+A*B           | 20     | 16     | 19     | -      | 36     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|State_update_datapath | (C:0x800000)+A*(B:0x51ec) | 21     | 16     | 25     | -      | 38     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++----------------------+---------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1023.066 ; gain = 390.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1045.793 ; gain = 413.059
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/sources_1/new/wheel_counter.vhd:73]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.srcs/sources_1/imports/new/N_reg.vhd:54]
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1052.668 ; gain = 419.934
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5365] Flop cmd_reg[4] is being inverted and renamed to cmd_reg[4]_inv.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     2|
+|2     |CARRY4  |    59|
+|3     |DSP48E1 |     7|
+|4     |LUT1    |    23|
+|5     |LUT2    |   153|
+|6     |LUT3    |    70|
+|7     |LUT4    |    53|
+|8     |LUT5    |   124|
+|9     |LUT6    |   220|
+|10    |MUXF7   |    49|
+|11    |MUXF8   |    23|
+|12    |FDCE    |   336|
+|13    |FDPE    |    17|
+|14    |FDRE    |    53|
+|15    |IBUF    |     3|
+|16    |IOBUF   |     4|
+|17    |OBUF    |    13|
++------+--------+------+
+
+Report Instance Areas: 
++------+----------------------+------------------------------+------+
+|      |Instance              |Module                        |Cells |
++------+----------------------+------------------------------+------+
+|1     |top                   |                              |  1209|
+|2     |  POSE                |State_update                  |   473|
+|3     |    FSM               |state_update_FSM              |    10|
+|4     |    dp                |State_update_datapath         |   463|
+|5     |      D_reg           |N_reg__parameterized0         |    41|
+|6     |      X_reg           |N_reg                         |    48|
+|7     |      Y_reg           |N_reg_2                       |    48|
+|8     |      head_reg        |N_reg_unsigned                |    52|
+|9     |  STREAM_FSM          |streaming_transmit_fsm        |    62|
+|10    |  URX                 |uart_rx                       |    99|
+|11    |  UTX                 |uart_tx                       |    60|
+|12    |  Wheel_L             |encoder_read                  |   198|
+|13    |    i2c_master_comp   |i2c_master_0                  |   121|
+|14    |    i2c_state_machine |i2c_stateMachine_1            |    46|
+|15    |    wheel             |wheel_counter                 |    31|
+|16    |  Wheel_R             |encoder_read__parameterized0  |   197|
+|17    |    i2c_master_comp   |i2c_master                    |   122|
+|18    |    i2c_state_machine |i2c_stateMachine              |    45|
+|19    |    wheel             |wheel_counter__parameterized0 |    30|
+|20    |  clk_div             |clkdiv                        |     4|
+|21    |  sned                |send_per                      |    52|
++------+----------------------+------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1057.809 ; gain = 425.074
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 8 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:25 . Memory (MB): peak = 1057.809 ; gain = 295.730
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1057.809 ; gain = 425.074
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 142 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1057.809 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 4 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+98 Infos, 125 Warnings, 100 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 1057.809 ; gain = 704.129
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1057.809 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/anixh/Desktop/ECE5710/Final_Project/Cat_logic/cat_logic/cat_logic.runs/synth_1/cat_receiver.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file cat_receiver_utilization_synth.rpt -pb cat_receiver_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 10:39:33 2026...
